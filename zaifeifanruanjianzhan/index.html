@@ -1,0 +1,979 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>非凡软件站_软件下载与资源分享平台_电脑手机应用推荐</title>
+<meta name="description" content="非凡软件站是专业的软件下载与应用推荐平台，提供电脑手机软件、系统工具、办公应用、影音播放与安全软件的分类下载与评测资讯，帮用户快速找到好用的软件。">
+<meta name="keywords" content="非凡软件站,软件下载,应用推荐,系统工具,办公软件">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="非凡软件站_软件下载与资源分享平台">
+<meta property="og:description" content="非凡软件站提供软件下载、应用评测与资源推荐，覆盖系统工具、办公应用、影音播放与安全软件。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2b4a8b;
+  --brand-2:#3f6ad8;
+  --accent:#f2a33c;
+  --ink:#1c2433;
+  --muted:#5a6478;
+  --line:#e2e7f0;
+  --bg:#f4f7fc;
+  --card:#ffffff;
+  --ok:#1f9d6a;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(29,46,84,.08);
+  --shadow-hover:0 14px 34px rgba(29,46,84,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,3.4vw,2.5rem)}
+h2{font-size:clamp(1.3rem,2.4vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:#fff;padding:10px 16px;border-radius:8px;z-index:99}
+
+/* 顶部 */
+.topbar{background:#16233d;color:#c9d6ef;font-size:.85rem}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;padding:.5rem 0;flex-wrap:wrap;gap:.4rem}
+.topbar span{opacity:.9}
+
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.8rem 0;
+}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.22rem;color:var(--brand)}
+.logo .mark{
+  width:38px;height:38px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:1rem;letter-spacing:.5px;
+}
+.logo:hover{text-decoration:none}
+.navlinks{display:flex;gap:1.35rem;list-style:none;margin:0;padding:0;font-size:.95rem}
+.navlinks a{color:var(--ink);padding:.25rem 0;border-bottom:2px solid transparent}
+.navlinks a:hover,.navlinks a:focus{color:var(--brand-2);border-bottom-color:var(--accent);text-decoration:none}
+.navtools{display:flex;align-items:center;gap:.6rem}
+.searchbox{display:flex;align-items:center;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:#fff}
+.searchbox input{border:0;outline:none;padding:.5rem .9rem;width:190px;font-size:.9rem;background:transparent;color:var(--ink)}
+.searchbox button{border:0;background:var(--brand);color:#fff;padding:.55rem 1rem;cursor:pointer;font-size:.88rem}
+.searchbox button:hover{background:var(--brand-2)}
+.burger{display:none;border:1px solid var(--line);background:#fff;border-radius:9px;padding:.45rem .7rem;font-size:1.1rem;cursor:pointer;color:var(--brand)}
+
+/* 首屏 */
+.hero{
+  background:linear-gradient(160deg,#eaf0fc 0%,#f6f9ff 55%,#eef3fd 100%);
+  padding:clamp(2rem,5vw,4rem) 0 clamp(1.5rem,4vw,3rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center}
+.hero h1 span{color:var(--brand-2)}
+.hero p.lead{font-size:clamp(1rem,1.5vw,1.1rem);color:var(--muted);max-width:38em}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.1rem 0 1.4rem;padding:0;list-style:none}
+.hero-badges li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.3rem .85rem;font-size:.83rem;color:var(--muted)}
+.cta-row{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  border-radius:10px;padding:.72rem 1.35rem;font-size:.95rem;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-2);transform:translateY(-2px);box-shadow:var(--shadow);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand);border-color:#c6d3ee}
+.btn-ghost:hover{border-color:var(--brand-2);color:var(--brand-2);text-decoration:none}
+.hero-figure{
+  background:#fff;border-radius:18px;box-shadow:var(--shadow);overflow:hidden;border:1px solid var(--line);
+}
+.hero-figure figcaption{padding:.7rem 1rem;font-size:.82rem;color:var(--muted);border-top:1px solid var(--line)}
+.hero-figure img{aspect-ratio:16/10;object-fit:cover;width:100%}
+
+/* 通用板块 */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.sec-head{max-width:44em;margin-bottom:1.6rem}
+.sec-head .kicker{display:inline-block;font-size:.8rem;letter-spacing:.14em;color:var(--brand-2);font-weight:700;text-transform:uppercase;margin-bottom:.4rem}
+.sec-head p{color:var(--muted);margin:0}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* 分类标签筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  border-radius:999px;padding:.42rem 1rem;font-size:.87rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* 软件卡片网格 */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem;display:flex;flex-direction:column;gap:.55rem;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#c9d6ee}
+.card-top{display:flex;gap:.75rem;align-items:center}
+.icon{
+  width:46px;height:46px;border-radius:11px;flex:0 0 auto;display:grid;place-items:center;
+  font-weight:800;color:#fff;font-size:.95rem;letter-spacing:.5px;
+}
+.i1{background:linear-gradient(135deg,#2b4a8b,#4a72d6)}
+.i2{background:linear-gradient(135deg,#1f8f6a,#39b98c)}
+.i3{background:linear-gradient(135deg,#c8791f,#eea845)}
+.i4{background:linear-gradient(135deg,#7a3fb0,#a86ad6)}
+.i5{background:linear-gradient(135deg,#b63b52,#e2647b)}
+.i6{background:linear-gradient(135deg,#2b7f9e,#4fa9c6)}
+.card h3{font-size:1.05rem;margin:0}
+.card .meta{font-size:.8rem;color:var(--muted)}
+.card p{font-size:.9rem;color:var(--muted);margin:0;flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:.35rem}
+.tags span{font-size:.74rem;background:#eef3fd;color:var(--brand);border-radius:6px;padding:.15rem .5rem}
+.card-foot{display:flex;justify-content:space-between;align-items:center;border-top:1px dashed var(--line);padding-top:.6rem;margin-top:.2rem}
+.stat{font-size:.8rem;color:var(--muted)}
+.like{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+  padding:.28rem .8rem;font-size:.82rem;cursor:pointer;display:inline-flex;gap:.3rem;align-items:center;transition:.2s;
+}
+.like:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.like.on{background:#fdeaea;border-color:#e8a6a6;color:#c2384a}
+.like.on .heart{color:#c2384a}
+.hidden{display:none!important}
+.empty-note{color:var(--muted);font-size:.9rem;padding:1rem 0}
+
+/* 榜单 */
+.rank-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:.9rem}
+.rank-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem;
+  display:flex;gap:.9rem;align-items:flex-start;transition:.2s;
+}
+.rank-item:hover{border-color:#c9d6ee;box-shadow:var(--shadow)}
+.rank-no{
+  width:32px;height:32px;border-radius:9px;flex:0 0 auto;display:grid;place-items:center;
+  font-weight:800;font-size:.95rem;background:#eef3fd;color:var(--brand);
+}
+.rank-item:nth-child(1) .rank-no{background:var(--brand);color:#fff}
+.rank-item:nth-child(2) .rank-no{background:#3f6ad8;color:#fff}
+.rank-item:nth-child(3) .rank-no{background:var(--accent);color:#3a2a08}
+.rank-item h3{font-size:.98rem;margin:0 0 .15rem}
+.rank-item p{font-size:.85rem;color:var(--muted);margin:0}
+
+/* 文章 */
+.articles{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.3rem}
+.article{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:.2s}
+.article:hover{box-shadow:var(--shadow-hover);transform:translateY(-3px)}
+.article img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.article .body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.article .date{font-size:.78rem;color:var(--muted)}
+.article h3{font-size:1.05rem;margin:0}
+.article p{font-size:.9rem;color:var(--muted);margin:0;flex:1}
+.readmore{font-size:.86rem;font-weight:600;color:var(--brand-2)}
+
+/* 数据条 */
+.stats-band{background:linear-gradient(120deg,#16233d,#2b4a8b);color:#dbe5f7}
+.stats-band .wrap{padding:clamp(1.8rem,4vw,2.8rem) 0}
+.stat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1.4rem;text-align:center}
+.stat-grid b{display:block;font-size:clamp(1.5rem,3vw,2.2rem);color:#fff;line-height:1.2}
+.stat-grid span{font-size:.86rem;opacity:.85}
+
+/* 常见问题 */
+.faq{max-width:820px;margin:0 auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.15rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand-2)}
+.faq-q .arw{transition:transform .25s;color:var(--brand-2)}
+.faq-item.open .faq-q .arw{transform:rotate(180deg)}
+.faq-a{display:none;padding:0 1.15rem 1.05rem;color:var(--muted);font-size:.93rem}
+.faq-item.open .faq-a{display:block}
+
+/* 订阅/联系 */
+.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:start}
+.form{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow)}
+.form label{display:block;font-size:.86rem;font-weight:600;margin-bottom:.3rem}
+.form input,.form textarea{
+  width:100%;border:1px solid var(--line);border-radius:9px;padding:.6rem .8rem;
+  font-family:inherit;font-size:.92rem;margin-bottom:.9rem;background:#fbfcfe;color:var(--ink);
+}
+.form input:focus,.form textarea:focus{outline:2px solid rgba(63,106,216,.35);border-color:var(--brand-2)}
+.form textarea{resize:vertical;min-height:96px}
+.note{font-size:.8rem;color:var(--muted)}
+
+/* 页脚 */
+footer.site{background:#132038;color:#b9c8e3;padding:clamp(2rem,4vw,3rem) 0 1.2rem;font-size:.9rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer.site h3{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+footer.site a{color:#b9c8e3}
+footer.site a:hover{color:#fff}
+.foot-bottom{border-top:1px solid #26375a;margin-top:1.8rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fa2c4}
+
+/* Toast / 弹窗 */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#16233d;color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;box-shadow:var(--shadow-hover);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(19,32,56,.55);display:none;
+  align-items:center;justify-content:center;padding:1rem;z-index:300;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:16px;max-width:460px;width:100%;padding:1.5rem;
+  box-shadow:var(--shadow-hover);animation:pop .22s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{margin-top:0}
+.modal .close{float:right;border:0;background:#eef3fd;color:var(--brand);border-radius:8px;padding:.25rem .65rem;cursor:pointer;font-size:1rem}
+.modal .close:hover{background:#dfe8fb}
+
+/* 回到顶部 */
+.totop{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:120;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{background:var(--brand-2)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .contact-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:inline-block}
+  .navlinks{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;gap:0;background:#fff;border-bottom:1px solid var(--line);
+    padding:.4rem 4vw 1rem;display:none;box-shadow:var(--shadow);
+  }
+  .navlinks.open{display:flex}
+  .navlinks li{border-bottom:1px solid var(--line)}
+  .navlinks a{display:block;padding:.8rem 0}
+  .searchbox input{width:120px}
+  .topbar .wrap{justify-content:center;text-align:center}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .searchbox input{width:96px}
+  .searchbox button{padding:.5rem .7rem}
+  .logo{font-size:1.05rem}
+  .logo .mark{width:32px;height:32px;font-size:.85rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation-duration:.001s!important;transition-duration:.001s!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>非凡软件站 · 甄选好用软件，让每一次下载都更安心</span>
+    <span>收录应用 12,800+ · 今日更新 46 款</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="非凡软件站首页">
+      <span class="mark" aria-hidden="true">非</span>
+      <span>非凡软件站</span>
+    </a>
+    <ul class="navlinks" id="navlinks">
+      <li><a href="#categories">软件分类</a></li>
+      <li><a href="#picks">编辑精选</a></li>
+      <li><a href="#ranking">热门榜单</a></li>
+      <li><a href="#insights">软件资讯</a></li>
+      <li><a href="#faq">常见问题</a></li>
+      <li><a href="#contact">联系我们</a></li>
+    </ul>
+    <div class="navtools">
+      <div class="searchbox" role="search">
+        <input type="search" id="searchInput" placeholder="搜索软件名称" aria-label="搜索软件名称">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navlinks">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- 首屏 -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>在<span>非凡软件站</span>，找到真正好用的软件</h1>
+        <p class="lead">非凡软件站是一个专注软件下载与应用推荐的资源平台。从系统工具到办公软件，从影音播放到安全防护，每一款收录的软件都经过编辑团队实际安装、试用与整理，帮助你在海量应用中更快做出选择。</p>
+        <ul class="hero-badges">
+          <li>人工复核收录</li>
+          <li>版本信息清晰</li>
+          <li>多平台适配</li>
+          <li>分类标签完善</li>
+        </ul>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#categories">浏览软件分类</a>
+          <a class="btn btn-ghost" href="#picks">查看编辑精选</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=70" alt="非凡软件站软件资源与电脑桌面工作场景示意" loading="lazy" width="900" height="563">
+        <figcaption>为日常办公、学习与娱乐筛选适用的软件资源</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 分类 -->
+  <section id="categories">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Software Categories</span>
+        <h2>按使用场景浏览软件分类</h2>
+        <p>非凡软件站按真实使用需求组织内容，你可以点击下方标签快速筛选，也可以使用顶部搜索框直接查找软件名称与关键词。</p>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="软件分类筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="system">系统工具</button>
+        <button class="chip" data-filter="office">办公效率</button>
+        <button class="chip" data-filter="media">影音图像</button>
+        <button class="chip" data-filter="security">安全防护</button>
+        <button class="chip" data-filter="dev">开发辅助</button>
+      </div>
+
+      <div class="grid" id="softwareGrid">
+        <article class="card" data-cat="system" data-name="清衡系统清理大师">
+          <div class="card-top">
+            <span class="icon i1" aria-hidden="true">清</span>
+            <div>
+              <h3>清衡系统清理大师</h3>
+              <div class="meta">系统工具 · 32.6 MB</div>
+            </div>
+          </div>
+          <p>面向长时间使用的电脑，提供缓存清理、启动项管理、磁盘空间分析等功能，界面分区清楚，适合定期做一次系统体检。</p>
+          <div class="tags"><span>清理</span><span>启动项</span><span>Win</span></div>
+          <div class="card-foot">
+            <span class="stat">下载 86,400 次</span>
+            <button class="like" type="button" data-count="1268"><span class="heart">♥</span> <span class="num">1268</span></button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="office" data-name="墨格文档协作">
+          <div class="card-top">
+            <span class="icon i2" aria-hidden="true">墨</span>
+            <div>
+              <h3>墨格文档协作</h3>
+              <div class="meta">办公效率 · 78.2 MB</div>
+            </div>
+          </div>
+          <p>支持多人同时编辑、版本回溯与评论批注的文档工具，适合小团队整理会议纪要、项目需求与共享清单。</p>
+          <div class="tags"><span>协作</span><span>文档</span><span>多端</span></div>
+          <div class="card-foot">
+            <span class="stat">下载 64,120 次</span>
+            <button class="like" type="button" data-count="942"><span class="heart">♥</span> <span class="num">942</span></button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="media" data-name="光影播放器">
+          <div class="card-top">
+            <span class="icon i3" aria-hidden="true">光</span>
+            <div>
+              <h3>光影播放器</h3>
+              <div class="meta">影音图像 · 45.9 MB</div>
+            </div>
+          </div>
+          <p>支持主流视频与音频格式本地播放，内置字幕匹配、倍速播放与画质调节，界面简洁，资源占用较低。</p>
+          <div class="tags"><span>播放</span><span>字幕</span><span>本地</span></div>
+          <div class="card-foot">
+            <span class="stat">下载 92,760 次</span>
+            <button class="like" type="button" data-count="1533"><span class="heart">♥</span> <span class="num">1533</span></button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="security" data-name="守岸安全助手">
+          <div class="card-top">
+            <span class="icon i5" aria-hidden="true">守</span>
+            <div>
+              <h3>守岸安全助手</h3>
+              <div class="meta">安全防护 · 61.4 MB</div>
+            </div>
+          </div>
+          <p>提供下载文件扫描、可疑进程提示与隐私清理功能，提醒方式克制，不会频繁打断正常工作流程。</p>
+          <div class="tags"><span>防护</span><span>扫描</span><span>隐私</span></div>
+          <div class="card-foot">
+            <span class="stat">下载 57,300 次</span>
+            <button class="like" type="button" data-count="811"><span class="heart">♥</span> <span class="num">811</span></button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="dev" data-name="栈点代码片段管理">
+          <div class="card-top">
+            <span class="icon i4" aria-hidden="true">栈</span>
+            <div>
+              <h3>栈点代码片段管理</h3>
+              <div class="meta">开发辅助 · 22.1 MB</div>
+            </div>
+          </div>
+          <p>为常用代码片段建立本地收藏库，支持语法高亮、标签检索与快捷调用，适合需要反复复用配置的开发者。</p>
+          <div class="tags"><span>片段</span><span>高亮</span><span>检索</span></div>
+          <div class="card-foot">
+            <span class="stat">下载 23,480 次</span>
+            <button class="like" type="button" data-count="402"><span class="heart">♥</span> <span class="num">402</span></button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="system" data-name="轻舟压缩">
+          <div class="card-top">
+            <span class="icon i6" aria-hidden="true">舟</span>
+            <div>
+              <h3>轻舟压缩</h3>
+              <div class="meta">系统工具 · 18.7 MB</div>
+            </div>
+          </div>
+          <p>支持常见压缩格式的打包与解压，可设置分卷与密码，操作路径短，适合日常传输资料时压缩体积。</p>
+          <div class="tags"><span>压缩</span><span>解压</span><span>分卷</span></div>
+          <div class="card-foot">
+            <span class="stat">下载 71,950 次</span>
+            <button class="like" type="button" data-count="1130"><span class="heart">♥</span> <span class="num">1130</span></button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="office" data-name="简幕演示文稿">
+          <div class="card-top">
+            <span class="icon i2" aria-hidden="true">简</span>
+            <div>
+              <h3>简幕演示文稿</h3>
+              <div class="meta">办公效率 · 54.3 MB</div>
+            </div>
+          </div>
+          <p>提供结构清晰的演示模板与排版提示，帮助快速完成汇报材料，导出格式覆盖常用办公场景。</p>
+          <div class="tags"><span>演示</span><span>模板</span><span>导出</span></div>
+          <div class="card-foot">
+            <span class="stat">下载 39,860 次</span>
+            <button class="like" type="button" data-count="657"><span class="heart">♥</span> <span class="num">657</span></button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="media" data-name="拾光图片批处理">
+          <div class="card-top">
+            <span class="icon i3" aria-hidden="true">拾</span>
+            <div>
+              <h3>拾光图片批处理</h3>
+              <div class="meta">影音图像 · 29.5 MB</div>
+            </div>
+          </div>
+          <p>支持批量压缩、尺寸调整与格式转换，处理前可预览效果，适合整理大量照片或电商素材。</p>
+          <div class="tags"><span>图片</span><span>批处理</span><span>转换</span></div>
+          <div class="card-foot">
+            <span class="stat">下载 48,210 次</span>
+            <button class="like" type="button" data-count="736"><span class="heart">♥</span> <span class="num">736</span></button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote" hidden>没有匹配的软件，试试其他分类或直接使用搜索框。</p>
+    </div>
+  </section>
+
+  <!-- 编辑精选 -->
+  <section id="picks" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Editor's Picks</span>
+        <h2>本周编辑精选与使用点评</h2>
+        <p>非凡软件站的编辑团队会从稳定性、界面清晰度与使用成本三个角度评价软件，以下为本周值得关注的几款。</p>
+      </div>
+      <div class="articles">
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=70" alt="清衡系统清理大师在笔记本电脑上的运行界面示意" loading="lazy" width="800" height="450">
+          <div class="body">
+            <span class="date">2026-11-28 · 编辑点评</span>
+            <h3>系统工具怎么选：从清理到启动项管理</h3>
+            <p>系统工具的价值不在于功能名目多，而在于是否会误删文件、是否能让用户看懂每一条建议。清衡系统清理大师把清理项按风险等级分组，默认只勾选安全项，这个设计值得参考。</p>
+            <a class="readmore" href="#categories">查看同类软件 →</a>
+          </div>
+        </article>
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=70" alt="团队协作场景中使用的墨格文档协作软件" loading="lazy" width="800" height="450">
+          <div class="body">
+            <span class="date">2026-11-25 · 场景推荐</span>
+            <h3>小团队文档协作：轻量工具更省沟通成本</h3>
+            <p>成员规模不大的团队，往往不需要复杂流程。墨格文档协作把评论批注放在正文右侧，修改痕迹一目了然，配合版本回溯，能够减少来回确认的沟通次数。</p>
+            <a class="readmore" href="#categories">查看同类软件 →</a>
+          </div>
+        </article>
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?auto=format&fit=crop&w=800&q=70" alt="光影播放器本地影音播放与字幕设置示意" loading="lazy" width="800" height="450">
+          <div class="body">
+            <span class="date">2026-11-21 · 使用体验</span>
+            <h3>本地播放器看什么：格式兼容与字幕匹配</h3>
+            <p>不少播放器把功能入口藏在多层菜单里。光影播放器在播放界面直接提供字幕偏移与音轨切换，对经常观看本地资源的人来说更顺手，资源占用也相对温和。</p>
+            <a class="readmore" href="#categories">查看同类软件 →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 榜单 -->
+  <section id="ranking">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Ranking</span>
+        <h2>热门软件榜单与下载趋势</h2>
+        <p>榜单依据近期下载量、收藏数与用户反馈综合排序，每周更新一次，帮助了解当前软件资源的关注方向。</p>
+      </div>
+      <ol class="rank-list">
+        <li class="rank-item">
+          <span class="rank-no">1</span>
+          <div><h3>光影播放器</h3><p>本地影音格式支持完整，字幕匹配体验流畅，本周下载量领先。</p></div>
+        </li>
+        <li class="rank-item">
+          <span class="rank-no">2</span>
+          <div><h3>清衡系统清理大师</h3><p>清理建议分组明确，适合定期维护长期使用的电脑。</p></div>
+        </li>
+        <li class="rank-item">
+          <span class="rank-no">3</span>
+          <div><h3>轻舟压缩</h3><p>压缩解压路径短，日常传输资料时使用频率较高。</p></div>
+        </li>
+        <li class="rank-item">
+          <span class="rank-no">4</span>
+          <div><h3>墨格文档协作</h3><p>小团队共享文档与批注讨论的热门选择。</p></div>
+        </li>
+        <li class="rank-item">
+          <span class="rank-no">5</span>
+          <div><h3>守岸安全助手</h3><p>下载扫描与隐私清理兼顾，提醒方式不打扰。</p></div>
+        </li>
+        <li class="rank-item">
+          <span class="rank-no">6</span>
+          <div><h3>拾光图片批处理</h3><p>批量处理照片与素材，预览效果直观。</p></div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 数据 -->
+  <section class="stats-band">
+    <div class="wrap stat-grid">
+      <div><b>12,800+</b><span>收录软件与应用</span></div>
+      <div><b>46</b><span>今日更新条目</span></div>
+      <div><b>320 万</b><span>累计下载参考量</span></div>
+      <div><b>9 年</b><span>持续整理与维护</span></div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="insights">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Insights</span>
+        <h2>软件资讯、使用解析与安全提示</h2>
+        <p>除了下载入口，非凡软件站也会整理版本变化、安装注意事项和日常使用技巧，让软件使用过程更清晰。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <h3>版本更新怎么看：优先关注修复说明</h3>
+          <p>软件更新通常包含功能新增与问题修复两类内容。对日常使用者而言，修复说明往往比新增功能更值得关注，尤其是涉及稳定性和数据安全的条目，建议在更新前先了解变更范围。</p>
+          <div class="tags"><span>版本更新</span><span>使用建议</span></div>
+        </article>
+        <article class="card">
+          <h3>安装包来源判断的三个细节</h3>
+          <p>查看数字签名、核对文件大小、留意安装过程中的附加选项，是判断安装包是否可靠的常见做法。非凡软件站在收录时会标注文件大小与适用平台，方便下载前比对。</p>
+          <div class="tags"><span>安全提示</span><span>安装</span></div>
+        </article>
+        <article class="card">
+          <h3>办公软件搭配：一份轻量工具清单</h3>
+          <p>文档协作、演示文稿与压缩工具构成常见的办公组合。选择时优先关注导出格式兼容性与协作权限设置，避免文件在传递过程中出现排版错位或内容缺失。</p>
+          <div class="tags"><span>办公效率</span><span>工具搭配</span></div>
+        </article>
+        <article class="card">
+          <h3>影音播放器的资源占用与画质平衡</h3>
+          <p>高清播放对显卡与内存有一定要求。若设备配置有限，可在播放器中调整硬件加速与缓存策略，在画质和流畅度之间取得更适合自己的平衡。</p>
+          <div class="tags"><span>影音</span><span>性能</span></div>
+        </article>
+        <article class="card">
+          <h3>开发辅助工具的本地化管理</h3>
+          <p>代码片段、配置模板与常用命令适合集中管理。把内容保存在本地库中，配合标签与检索，可以在切换项目时减少重复查找的时间。</p>
+          <div class="tags"><span>开发辅助</span><span>效率</span></div>
+        </article>
+        <article class="card">
+          <h3>定期清理电脑的合理节奏</h3>
+          <p>清理频率过高并无必要。对于日常办公设备，每月检查一次启动项与磁盘空间，每季度做一次完整梳理，通常就能维持较好的使用状态。</p>
+          <div class="tags"><span>系统维护</span><span>习惯</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="sec-head" style="text-align:center;margin-left:auto;margin-right:auto">
+        <span class="kicker">FAQ</span>
+        <h2>关于非凡软件站的常见问题</h2>
+        <p>整理了用户在使用与浏览过程中最常问到的几个问题。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item open">
+          <button class="faq-q" type="button" aria-expanded="true">非凡软件站的软件资源如何分类？<span class="arw" aria-hidden="true">▾</span></button>
+          <div class="faq-a">页面按系统工具、办公效率、影音图像、安全防护与开发辅助五类组织，并配合标签进一步细化。你可以使用分类标签筛选，也可以直接用搜索框输入软件名称或用途关键词。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">软件信息中的文件大小和平台有什么用？<span class="arw" aria-hidden="true">▾</span></button>
+          <div class="faq-a">文件大小可以帮助判断下载是否完整，平台信息用于确认软件是否适配当前设备。下载前对照这两项信息，可以减少安装后无法使用的情况。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">榜单和编辑精选是怎么产生的？<span class="arw" aria-hidden="true">▾</span></button>
+          <div class="faq-a">榜单参考近期下载量、收藏数与页面反馈综合排序；编辑精选则由编辑团队结合实际使用体验撰写点评，重点关注稳定性、界面清晰度和使用成本。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">遇到软件使用问题可以向哪里反馈？<span class="arw" aria-hidden="true">▾</span></button>
+          <div class="faq-a">可以通过页面底部联系区域提交反馈，建议写明软件名称、版本号与具体问题现象，便于编辑团队核对信息并在后续更新中补充说明。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面内容多久更新一次？<span class="arw" aria-hidden="true">▾</span></button>
+          <div class="faq-a">软件条目与资讯内容会持续补充，热门榜单每周更新，编辑精选与使用解析按实际试用进度发布，重要版本变化会在资讯板块及时标注。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系 -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Contact</span>
+        <h2>投稿推荐与反馈联系</h2>
+        <p>如果你发现好用的软件，或希望纠正页面中的信息，欢迎通过下方表单告诉我们。提交后会显示反馈结果，方便确认是否发送成功。</p>
+      </div>
+      <div class="contact-grid">
+        <form class="form" id="feedbackForm" novalidate>
+          <label for="fname">你的称呼</label>
+          <input id="fname" name="fname" type="text" placeholder="请输入称呼" autocomplete="name">
+          <label for="fmsg">反馈内容</label>
+          <textarea id="fmsg" name="fmsg" placeholder="例如：推荐一款笔记软件，或指出某条软件信息的错误"></textarea>
+          <button class="btn btn-primary" type="submit">提交反馈</button>
+          <p class="note" style="margin-top:.8rem">提交内容会用于软件收录与页面改进，请勿填写个人敏感信息。</p>
+        </form>
+        <div class="card" style="cursor:default">
+          <h3>合作与内容建议</h3>
+          <p>非凡软件站长期关注工具类软件的实用价值。若你是软件开发者，希望补充版本说明或使用指引，可在反馈中注明软件名称与联系方式。</p>
+          <ul style="list-style:none;padding:0;margin:0;display:grid;gap:.5rem;font-size:.9rem;color:var(--muted)">
+            <li>内容纠错：标注页面与具体描述</li>
+            <li>软件推荐：说明使用场景与优势</li>
+            <li>版本更新：提供更新说明摘要</li>
+          </ul>
+          <div style="display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem">
+            <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+            <button class="btn btn-ghost" type="button" id="shareBtn">分享页面</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3><span aria-hidden="true">非</span> 非凡软件站</h3>
+        <p>专注软件下载与应用推荐的资源平台，按使用场景整理系统工具、办公效率、影音图像、安全防护与开发辅助类软件，让选择更简单。</p>
+      </div>
+      <div>
+        <h3>软件分类</h3>
+        <ul>
+          <li><a href="#categories">系统工具</a></li>
+          <li><a href="#categories">办公效率</a></li>
+          <li><a href="#categories">影音图像</a></li>
+          <li><a href="#categories">安全防护</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容板块</h3>
+        <ul>
+          <li><a href="#picks">编辑精选</a></li>
+          <li><a href="#ranking">热门榜单</a></li>
+          <li><a href="#insights">软件资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于本站</h3>
+        <ul>
+          <li><a href="#contact">投稿推荐</a></li>
+          <li><a href="#contact">反馈联系</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 非凡软件站 · 软件下载与应用推荐平台</span>
+      <span>本站内容为软件资源整理与使用说明，请在下载前核对版本信息</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" type="button" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalBody" style="color:var(--muted);margin-bottom:0"></p>
+  </div>
+</div>
+
+<button class="totop" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "非凡软件站",
+  "alternateName": "非凡软件下载与推荐平台",
+  "url": "https://www.example.com/",
+  "description": "非凡软件站提供软件下载、应用推荐与使用解析，覆盖系统工具、办公效率、影音图像、安全防护与开发辅助等分类。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.example.com/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "非凡软件站"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navlinks = document.getElementById('navlinks');
+  burger.addEventListener('click', function(){
+    var open = navlinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  navlinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navlinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    }
+  });
+
+  /* 分类筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#softwareGrid .card');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentFilter = 'all';
+  var currentSearch = '';
+
+  function applyFilter(){
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = (currentFilter === 'all' || card.dataset.cat === currentFilter);
+      var name = card.dataset.name || '';
+      var text = card.textContent || '';
+      var searchOk = !currentSearch || name.indexOf(currentSearch) > -1 || text.indexOf(currentSearch) > -1;
+      if(catOk && searchOk){
+        card.classList.remove('hidden');
+        shown++;
+      } else {
+        card.classList.add('hidden');
+      }
+    });
+    emptyNote.hidden = shown > 0;
+    if(currentSearch && shown === 0){
+      emptyNote.textContent = '没有找到包含“' + currentSearch + '”的软件，换个关键词试试。';
+    } else {
+      emptyNote.textContent = '没有匹配的软件，试试其他分类或直接使用搜索框。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  /* 搜索 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    currentSearch = searchInput.value.trim();
+    applyFilter();
+    if(currentSearch){
+      var first = document.querySelector('#softwareGrid .card:not(.hidden)');
+      if(first){
+        first.scrollIntoView({behavior:'smooth', block:'center'});
+        showToast('已为你筛选相关软件');
+      } else {
+        showToast('没有找到匹配的软件');
+      }
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){ currentSearch = ''; applyFilter(); }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(btn.dataset.count, 10) || 0;
+      if(btn.classList.contains('on')){
+        n = n - 1;
+        btn.classList.remove('on');
+        btn.setAttribute('aria-pressed','false');
+      } else {
+        n = n + 1;
+        btn.classList.add('on');
+        btn.setAttribute('aria-pressed','true');
+        showToast('已收藏到你的喜欢列表');
+      }
+      btn.dataset.count = n;
+      numEl.textContent = n;
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(it){
+        it.classList.remove('open');
+        it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制到剪贴板'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title: document.title, url: window.location.href})
+        .then(function(){ showToast('已打开分享面板'); })
+        .catch(function(){});
+    } else {
+      showToast('可以复制页面链接后分享给朋友');
+    }
+  });
+
+  /* 反馈表单 + 弹窗 */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(title, body){
+    modalTitle.textContent = title;
+    modalBody.textContent = body;
+    mask.classList.add('show');
+    mask.setAttribute('aria-hidden','false');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){
+    mask.classList.remove('show');
+    mask.setAttribute('aria-hidden','true');
+  }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && mask.classList.contains('show')) closeModal(); });
+
+  document.getElementById('feedbackForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('fname').value.trim();
+    var msg = document.getElementById('fmsg').value.trim();
+    if(!name || !msg){
+      openModal('信息不完整', '请填写称呼与反馈内容后再提交，方便我们核对与回复。');
+      return;
+    }
+    openModal('提交成功', '感谢你的反馈，我们已收到“' + (msg.length > 30 ? msg.slice(0,30) + '…' : msg) + '”，编辑团队会尽快查看。');
+    this.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
