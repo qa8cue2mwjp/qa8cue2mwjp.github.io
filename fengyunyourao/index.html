@@ -1,0 +1,883 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>丰韵犹饶_丰韵犹饶品牌故事_丰韵犹饶生活方式</title>
+<meta name="description" content="丰韵犹饶是一个专注东方丰盈美学与从容生活方式的品牌官网，讲述成熟韵味的穿搭、饮食、旅居与心境养成，呈现丰韵犹饶的日常质感。">
+<meta name="keywords" content="丰韵犹饶,丰韵犹饶品牌,丰盈美学,东方韵味,从容生活">
+<link rel="canonical" href="https://www.fengyunyurao.example.com/">
+<meta property="og:title" content="丰韵犹饶_丰韵犹饶品牌故事_丰韵犹饶生活方式">
+<meta property="og:description" content="丰韵犹饶专注东方丰盈美学与从容生活方式，呈现成熟韵味的穿搭、饮食、旅居与心境养成。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f5d62;
+  --brand-deep:#1f4146;
+  --brand-soft:#e6efed;
+  --accent:#c0794a;
+  --accent-soft:#f6e7da;
+  --ink:#26312f;
+  --ink-2:#4a5a57;
+  --ink-3:#7c8b88;
+  --line:#d9e2df;
+  --bg:#f7faf8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(31,65,70,.08);
+  --shadow-lg:0 18px 48px rgba(31,65,70,.14);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.8;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none;transition:color .25s}
+a:hover,a:focus-visible{color:var(--accent)}
+ul{list-style:none}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 20px}
+section{scroll-margin-top:78px}
+h1,h2,h3{line-height:1.35;font-weight:700;color:var(--brand-deep)}
+h1{font-size:clamp(1.85rem,4.2vw,3rem);letter-spacing:.02em}
+h2{font-size:clamp(1.4rem,2.6vw,2rem);margin-bottom:.7em}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;color:var(--accent);
+  font-weight:700;margin-bottom:.8em;text-transform:uppercase;
+}
+.lead{color:var(--ink-2);font-size:clamp(1rem,1.4vw,1.1rem);max-width:64ch}
+
+/* ===== header ===== */
+.site-header{
+  position:sticky;top:0;z-index:50;background:rgba(247,250,248,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;height:70px}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.16em;color:var(--brand-deep);
+  display:flex;align-items:center;gap:10px;white-space:nowrap;
+}
+.logo .dot{width:10px;height:10px;border-radius:50%;background:var(--accent);display:inline-block}
+.nav-links{display:flex;gap:26px;align-items:center}
+.nav-links a{font-size:.95rem;color:var(--ink-2);font-weight:500;position:relative;padding:6px 0}
+.nav-links a::after{
+  content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--accent);
+  transition:width .28s ease;
+}
+.nav-links a:hover::after,.nav-links a:focus-visible::after{width:100%}
+.nav-links a:hover{color:var(--brand-deep)}
+.nav-tools{display:flex;align-items:center;gap:10px}
+.search-box{position:relative;display:flex;align-items:center}
+.search-box input{
+  width:150px;border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:8px 34px 8px 14px;font-size:.88rem;color:var(--ink);outline:none;
+  transition:width .3s,border-color .25s,box-shadow .25s;font-family:inherit;
+}
+.search-box input:focus{width:200px;border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-soft)}
+.search-box button{
+  position:absolute;right:4px;border:0;background:var(--brand);color:#fff;
+  width:26px;height:26px;border-radius:50%;cursor:pointer;font-size:.8rem;
+  display:flex;align-items:center;justify-content:center;
+}
+.search-box button:hover{background:var(--accent)}
+.menu-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:42px;height:42px;cursor:pointer;font-size:1.1rem;color:var(--brand-deep);
+}
+.mobile-panel{display:none;border-top:1px solid var(--line);background:#fff;padding:10px 20px 20px}
+.mobile-panel.open{display:block}
+.mobile-panel a{display:block;padding:12px 4px;border-bottom:1px dashed var(--line);color:var(--ink-2);font-weight:500}
+.mobile-panel a:last-child{border-bottom:0}
+
+/* ===== hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#1f4146 0%,#2f5d62 52%,#3d7478 100%);
+  color:#eef5f3;
+}
+.hero::after{
+  content:"";position:absolute;right:-80px;top:-80px;width:340px;height:340px;
+  border-radius:50%;background:radial-gradient(circle,rgba(192,121,74,.42),transparent 68%);
+}
+.hero-inner{
+  position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;
+  gap:46px;align-items:center;padding:72px 0 76px;
+}
+.hero h1{color:#fff}
+.hero .eyebrow{color:#f0c39f}
+.hero p{color:#cfe1dd;margin-top:16px;max-width:52ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:12px 26px;
+  font-weight:600;font-size:.95rem;cursor:pointer;border:1px solid transparent;
+  transition:transform .2s,background .25s,color .25s,box-shadow .25s;font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#a9663c;color:#fff;transform:translateY(-2px);box-shadow:0 10px 24px rgba(192,121,74,.35)}
+.btn-ghost{background:transparent;border-color:rgba(255,255,255,.45);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff}
+.hero-art{border-radius:22px;overflow:hidden;box-shadow:0 26px 60px rgba(0,0,0,.28)}
+.hero-art img{aspect-ratio:4/3;object-fit:cover}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:34px;
+  border-top:1px solid rgba(255,255,255,.2);padding-top:22px;max-width:460px;
+}
+.hero-stats b{display:block;font-size:1.5rem;color:#fff;line-height:1.2}
+.hero-stats span{font-size:.8rem;color:#bcd2ce;letter-spacing:.06em}
+
+/* ===== generic band ===== */
+.band{padding:70px 0}
+.band.alt{background:#fff}
+.section-head{max-width:720px;margin-bottom:34px}
+.grid{display:grid;gap:22px}
+.g-3{grid-template-columns:repeat(3,1fr)}
+.g-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px;transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#c4d6d2}
+.card h3{margin-bottom:10px}
+.card p{color:var(--ink-2);font-size:.94rem}
+.tag{
+  display:inline-block;font-size:.74rem;letter-spacing:.08em;padding:4px 12px;border-radius:999px;
+  background:var(--brand-soft);color:var(--brand-deep);font-weight:600;margin-bottom:14px;
+}
+.icon-badge{
+  width:46px;height:46px;border-radius:13px;background:var(--accent-soft);color:var(--accent);
+  display:flex;align-items:center;justify-content:center;font-size:1.2rem;font-weight:800;margin-bottom:16px;
+}
+
+/* ===== philosophy split ===== */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:46px;align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.split-text p{color:var(--ink-2);margin-bottom:14px}
+.checklist{margin-top:20px;display:grid;gap:12px}
+.checklist li{display:flex;gap:12px;align-items:flex-start;font-size:.95rem;color:var(--ink-2)}
+.checklist li::before{
+  content:"✓";flex:0 0 22px;height:22px;border-radius:50%;background:var(--brand);
+  color:#fff;font-size:.75rem;display:flex;align-items:center;justify-content:center;margin-top:5px;
+}
+
+/* ===== filter chips + stories ===== */
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:8px 18px;font-size:.88rem;cursor:pointer;transition:all .22s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(47,93,98,.25)}
+.story-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.story{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .28s,box-shadow .28s;
+}
+.story:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.story img{aspect-ratio:16/10;object-fit:cover}
+.story-body{padding:22px;display:flex;flex-direction:column;flex:1}
+.story-body h3{font-size:1.1rem;margin-bottom:8px}
+.story-body p{font-size:.9rem;color:var(--ink-2);flex:1}
+.story-meta{
+  display:flex;justify-content:space-between;align-items:center;margin-top:18px;
+  padding-top:14px;border-top:1px dashed var(--line);font-size:.8rem;color:var(--ink-3);
+}
+.like-btn{
+  border:0;background:transparent;color:var(--ink-3);cursor:pointer;font-size:.85rem;
+  display:flex;align-items:center;gap:6px;padding:4px 8px;border-radius:999px;
+  transition:background .2s,color .2s;font-family:inherit;
+}
+.like-btn:hover{background:var(--accent-soft);color:var(--accent)}
+.like-btn.liked{color:var(--accent);font-weight:700}
+.empty-tip{display:none;padding:26px;text-align:center;color:var(--ink-3);border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* ===== numbers / rituals ===== */
+.ritual-list{display:grid;gap:16px}
+.ritual{
+  display:grid;grid-template-columns:64px 1fr;gap:20px;padding:22px;background:#fff;
+  border:1px solid var(--line);border-radius:var(--radius);transition:border-color .25s,box-shadow .25s;
+}
+.ritual:hover{border-color:#c4d6d2;box-shadow:var(--shadow)}
+.ritual .num{
+  font-size:1.35rem;font-weight:800;color:var(--accent);background:var(--accent-soft);
+  border-radius:14px;display:flex;align-items:center;justify-content:center;height:64px;
+}
+.ritual p{font-size:.94rem;color:var(--ink-2)}
+
+/* ===== quote / voice ===== */
+.voices{background:var(--brand-deep);color:#e8f2ef;padding:70px 0}
+.voices h2{color:#fff}
+.voices .eyebrow{color:#f0c39f}
+.voice-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:34px}
+.voice{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);
+  border-radius:var(--radius);padding:24px;transition:background .25s,transform .25s;
+}
+.voice:hover{background:rgba(255,255,255,.12);transform:translateY(-4px)}
+.voice p{font-size:.94rem;color:#cfe1dd;margin-bottom:16px}
+.voice .who{display:flex;align-items:center;gap:12px;font-size:.85rem}
+.voice .who span{color:#9fc0bb}
+.avatar{
+  width:40px;height:40px;border-radius:50%;background:var(--accent);color:#fff;
+  display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.9rem;
+}
+
+/* ===== FAQ ===== */
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;border:0;background:transparent;padding:20px 22px;cursor:pointer;
+  font-size:1rem;font-weight:600;color:var(--brand-deep);display:flex;justify-content:space-between;
+  gap:16px;font-family:inherit;transition:background .2s;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .mark{color:var(--accent);font-size:1.2rem;transition:transform .3s;flex:0 0 auto}
+.faq-item.open .faq-q .mark{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-a p{padding:0 22px 20px;color:var(--ink-2);font-size:.94rem}
+
+/* ===== join / cta ===== */
+.cta{
+  background:linear-gradient(140deg,#f6e7da 0%,#e6efed 100%);
+  border-radius:24px;padding:52px 40px;text-align:center;box-shadow:var(--shadow);
+}
+.cta p{max-width:60ch;margin:12px auto 26px;color:var(--ink-2)}
+.cta-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:14px}
+.btn-solid{background:var(--brand);color:#fff}
+.btn-solid:hover{background:var(--brand-deep);color:#fff;transform:translateY(-2px)}
+.btn-line{background:#fff;border-color:var(--line);color:var(--brand-deep)}
+.btn-line:hover{border-color:var(--brand);color:var(--brand)}
+
+/* ===== footer ===== */
+.site-footer{background:#1b3236;color:#b9cfcb;padding:56px 0 26px;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:16px;letter-spacing:.06em}
+.site-footer a{color:#b9cfcb;font-size:.9rem}
+.site-footer a:hover{color:#f0c39f}
+.site-footer li{margin-bottom:10px;font-size:.9rem}
+.foot-about p{font-size:.9rem;line-height:1.9;margin-top:12px;max-width:34ch}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:38px;padding-top:20px;
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.82rem;color:#8fada8;
+}
+
+/* ===== toast + backtop + modal ===== */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:var(--brand-deep);color:#fff;padding:12px 24px;border-radius:999px;font-size:.9rem;
+  box-shadow:var(--shadow-lg);transition:opacity .3s,transform .3s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:22px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:100;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--accent);transform:translateY(-3px)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,40,42,.55);backdrop-filter:blur(3px);
+  display:none;align-items:center;justify-content:center;padding:20px;z-index:130;
+}
+.modal-mask.open{display:flex}
+.modal{
+  background:#fff;border-radius:20px;max-width:520px;width:100%;padding:32px;
+  box-shadow:var(--shadow-lg);animation:pop .28s ease;
+}
+@keyframes pop{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.modal h3{margin-bottom:12px}
+.modal p{color:var(--ink-2);font-size:.94rem;margin-bottom:20px}
+.modal-actions{display:flex;gap:12px;justify-content:flex-end;flex-wrap:wrap}
+
+/* ===== responsive ===== */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:34px;padding:56px 0 60px}
+  .hero-art{max-width:560px}
+  .g-3,.story-grid,.voice-grid{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .nav-links{gap:18px}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .nav-links,.search-box{display:none}
+  .menu-toggle{display:block}
+  .band{padding:52px 0}
+  .g-3,.g-2,.story-grid,.voice-grid,.split,.ritual{grid-template-columns:1fr}
+  .split{gap:26px}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:8px}
+  .hero-stats b{font-size:1.2rem}
+  .cta{padding:38px 22px}
+  .modal{padding:26px 22px}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:480px){
+  .hero-stats{grid-template-columns:1fr;border-top:0;padding-top:0;gap:14px}
+  .hero-stats div{border-top:1px solid rgba(255,255,255,.2);padding-top:12px}
+  .foot-grid{grid-template-columns:1fr}
+  .logo{font-size:1.15rem;letter-spacing:.1em}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a href="#top" class="logo" aria-label="丰韵犹饶首页"><span class="dot" aria-hidden="true"></span>丰韵犹饶</a>
+    <nav class="nav-links" aria-label="主导航">
+      <a href="#about">品牌理念</a>
+      <a href="#stories">丰韵故事</a>
+      <a href="#rituals">日常仪养</a>
+      <a href="#voices">韵友之声</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+    <div class="nav-tools">
+      <div class="search-box">
+        <input id="searchInput" type="search" placeholder="搜索丰韵故事" aria-label="站内搜索">
+        <button id="searchBtn" aria-label="开始搜索">🔍</button>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    </div>
+  </div>
+  <div class="mobile-panel" id="mobilePanel">
+    <a href="#about">品牌理念</a>
+    <a href="#stories">丰韵故事</a>
+    <a href="#rituals">日常仪养</a>
+    <a href="#voices">韵友之声</a>
+    <a href="#faq">常见问答</a>
+    <a href="#join">加入韵友</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">Feng Yun You Rao</span>
+        <h1>丰韵犹饶：让成熟之美在从容里生长</h1>
+        <p>丰韵犹饶相信，真正的好状态不靠追赶，而靠沉淀。我们以东方丰盈美学为根，从衣着、饮食、旅居到心境，陪你把日子过成有层次、有余味的模样。</p>
+        <div class="hero-actions">
+          <a href="#stories" class="btn btn-primary">读丰韵故事</a>
+          <a href="#join" class="btn btn-ghost">加入韵友</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>128</b><span>篇丰韵专栏</span></div>
+          <div><b>36</b><span>座在地合作空间</span></div>
+          <div><b>9年</b><span>丰韵犹饶持续记录</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=900&q=80" alt="丰韵犹饶品牌主视觉：暖光下的花与器物，呈现东方丰盈美学的从容质感" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="band" id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">品牌理念</span>
+        <h2>丰韵犹饶，是一种不着急的美</h2>
+        <p class="lead">我们不做年龄的对手，只做时间的同路人。丰韵犹饶把“丰”理解为饱满、厚实与余裕，把“韵”理解为气度、节奏与分寸感，二者相加，才是可持续的从容。</p>
+      </div>
+      <div class="grid g-3">
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">丰</div>
+          <h3>丰：有厚度的饱满</h3>
+          <p>丰韵犹饶推崇有内容的丰盈——肌理的丰厚、餐桌的丰盛、经历带来的丰实。我们记录那些不必刻意收着的曲线与笑声，也记录一个人从紧绷走向舒展的过程。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">韵</div>
+          <h3>韵：有分寸的节奏</h3>
+          <p>韵是说话的分寸、行走的节拍、进退的余地。在丰韵犹饶的栏目里，你会读到关于慢一点、稳一点、留一点的经验，它们让丰韵犹饶的审美落回生活。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">饶</div>
+          <h3>饶：有余量的生活</h3>
+          <p>饶是余味，也是余裕。丰韵犹饶倡导给日程留白、给衣柜留空、给关系留温度，让生活有余地承接意外的惊喜，这正是丰韵犹饶反复书写的关键词。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPLIT -->
+  <section class="band alt">
+    <div class="wrap split">
+      <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80" alt="丰韵犹饶生活方式场景：午后长桌与茶器，体现丰韵犹饶的从容聚餐氛围" loading="lazy">
+      <div class="split-text">
+        <span class="eyebrow">生活主张</span>
+        <h2>把审美变成可以坚持的日常</h2>
+        <p>丰韵犹饶不提供速成的形象方案，而是把审美拆成一件件可执行的日常：一双合脚的鞋、一顿慢慢吃的饭、一次不赶时间的散步。真正的丰韵犹饶，长在重复里。</p>
+        <p>品牌从九年前的一间小书房开始，用走访与手记记录成熟之美的样本。今天，丰韵犹饶仍保持每月一次线下对谈的习惯，让线上的文字与线下的体温彼此印证。</p>
+        <ul class="checklist">
+          <li>衣着上讲究剪裁与面料，容许身体自在呼吸</li>
+          <li>饮食上重季节与时令，丰盛但不过量</li>
+          <li>旅居上偏爱小城慢行，给感官留出空位</li>
+          <li>心境上练习松弛，把从容当作长期功课</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORIES -->
+  <section class="band" id="stories">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">丰韵故事</span>
+        <h2>六个被丰韵犹饶记住的样本</h2>
+        <p class="lead">这些故事谈穿搭、谈餐桌、谈旅居、谈心境，全部围绕丰韵犹饶展开。点击标签筛选，或在右上角搜索框输入关键词，找到与你此刻状态相近的那一篇。</p>
+      </div>
+      <div class="chips" role="group" aria-label="故事标签筛选">
+        <button class="chip active" data-tag="all">全部</button>
+        <button class="chip" data-tag="衣着">衣着</button>
+        <button class="chip" data-tag="餐桌">餐桌</button>
+        <button class="chip" data-tag="旅居">旅居</button>
+        <button class="chip" data-tag="心境">心境</button>
+      </div>
+      <div class="story-grid" id="storyGrid">
+
+        <article class="story" data-tag="衣着" data-title="一件亚麻衬衫的十年与丰韵犹饶">
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=80" alt="丰韵犹饶衣着专栏配图：亚麻衬衫与自然光，讲述丰韵犹饶的面料观" loading="lazy">
+          <div class="story-body">
+            <span class="tag">衣着</span>
+            <h3>一件亚麻衬衫的十年</h3>
+            <p>丰韵犹饶的老读者阿棠留着同一件亚麻衬衫十年。洗到发软的面料贴着肩线，她说这才是丰韵犹饶讲的那种“越穿越像自己”。</p>
+            <div class="story-meta">
+              <button class="like-btn" data-count="128"><span aria-hidden="true">♡</span><span class="n">128</span> 赞</button>
+              <span>2026 · 秋</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="story" data-tag="餐桌" data-title="一桌慢食与丰韵犹饶的待客温度">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=80" alt="丰韵犹饶餐桌专栏配图：长桌上的慢食与烛光，呈现丰韵犹饶的待客之道" loading="lazy">
+          <div class="story-body">
+            <span class="tag">餐桌</span>
+            <h3>一桌慢食的温度</h3>
+            <p>从五道菜减到三道，从满桌到留白，丰韵犹饶的餐桌实验证明：待客的诚意不靠数量，靠火候与时间。</p>
+            <div class="story-meta">
+              <button class="like-btn" data-count="96"><span aria-hidden="true">♡</span><span class="n">96</span> 赞</button>
+              <span>2026 · 夏</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="story" data-tag="旅居" data-title="小城慢行中的丰韵犹饶">
+          <img src="https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&w=800&q=80" alt="丰韵犹饶旅居专栏配图：清晨的小城街巷与石板路，体现丰韵犹饶的慢行方式" loading="lazy">
+          <div class="story-body">
+            <span class="tag">旅居</span>
+            <h3>在小城住满七天</h3>
+            <p>丰韵犹饶的旅居建议只有一个：住满七天再评价一座城。只有过完一整个菜市场周期，你才会知道它真正的味道。</p>
+            <div class="story-meta">
+              <button class="like-btn" data-count="154"><span aria-hidden="true">♡</span><span class="n">154</span> 赞</button>
+              <span>2026 · 春</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="story" data-tag="心境" data-title="丰韵犹饶谈松弛的练习">
+          <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=800&q=80" alt="丰韵犹饶心境专栏配图：室内静坐与柔和光线，记录丰韵犹饶的松弛练习" loading="lazy">
+          <div class="story-body">
+            <span class="tag">心境</span>
+            <h3>松弛是可以练的</h3>
+            <p>丰韵犹饶给出一份十二周的心境练习清单：每周只改一件小事，从缩短通勤到睡前放下手机，让紧绷有处可放。</p>
+            <div class="story-meta">
+              <button class="like-btn" data-count="212"><span aria-hidden="true">♡</span><span class="n">212</span> 赞</button>
+              <span>2025 · 冬</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="story" data-tag="衣着" data-title="丰韵犹饶的色彩减法">
+          <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&w=800&q=80" alt="丰韵犹饶衣着专栏配图：衣架与柔和色系面料，体现丰韵犹饶的色彩减法主张" loading="lazy">
+          <div class="story-body">
+            <span class="tag">衣着</span>
+            <h3>先做色彩减法</h3>
+            <p>丰韵犹饶的衣柜整理法从“减到九色”开始。颜色越克制，面貌越清晰，这是许多韵友共同的体会。</p>
+            <div class="story-meta">
+              <button class="like-btn" data-count="87"><span aria-hidden="true">♡</span><span class="n">87</span> 赞</button>
+              <span>2026 · 秋</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="story" data-tag="餐桌" data-title="丰韵犹饶的四季茶单">
+          <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=800&q=80" alt="丰韵犹饶餐桌专栏配图：茶汤与陶杯，展示丰韵犹饶四季茶单的温润质感" loading="lazy">
+          <div class="story-body">
+            <span class="tag">餐桌</span>
+            <h3>四季茶单与节气</h3>
+            <p>丰韵犹饶按节气排出一年茶单：春清淡、夏生津、秋温润、冬厚实。喝对了季节，身体的节奏也就顺了。</p>
+            <div class="story-meta">
+              <button class="like-btn" data-count="73"><span aria-hidden="true">♡</span><span class="n">73</span> 赞</button>
+              <span>2025 · 秋</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的丰韵故事，换个关键词试试，例如“亚麻”“茶”“小城”。</p>
+    </div>
+  </section>
+
+  <!-- RITUALS -->
+  <section class="band alt" id="rituals">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">日常仪养</span>
+        <h2>丰韵犹饶的五件小事</h2>
+        <p class="lead">把丰韵犹饶拆解成每天都能做到的五个动作。它们不昂贵，却持续有效，是需要一点点耐心才能看见回报的投资。</p>
+      </div>
+      <div class="ritual-list">
+        <div class="ritual">
+          <div class="num" aria-hidden="true">01</div>
+          <div>
+            <h3>晨间十分钟的身体对话</h3>
+            <p>起床后不急着看手机，先做十分钟舒展。丰韵犹饶认为，丰盈的身体感来自被觉察，而不是被评判。伸展、呼吸、站稳，是一天丰韵犹饶的起点。</p>
+          </div>
+        </div>
+        <div class="ritual">
+          <div class="num" aria-hidden="true">02</div>
+          <div>
+            <h3>一餐认真坐下来的饭</h3>
+            <p>至少一餐不站着吃、不边走边吃。丰韵犹饶建议把手机放远，用二十分钟吃完一餐。慢下来的咀嚼，是最便宜的丰韵犹饶实践。</p>
+          </div>
+        </div>
+        <div class="ritual">
+          <div class="num" aria-hidden="true">03</div>
+          <div>
+            <h3>一周一次的面料整理</h3>
+            <p>把衣柜按触感重新排一遍：哪些贴身、哪些透气、哪些只会挂在角落。丰韵犹饶的衣着观从了解面料开始，也从诚实面对自己开始。</p>
+          </div>
+        </div>
+        <div class="ritual">
+          <div class="num" aria-hidden="true">04</div>
+          <div>
+            <h3>每月一次不赶时间的散步</h3>
+            <p>不带目的地走四十分钟，允许自己绕路。丰韵犹饶把这种散步叫“给感官留空”，许多灵感都诞生在计划之外。</p>
+          </div>
+        </div>
+        <div class="ritual">
+          <div class="num" aria-hidden="true">05</div>
+          <div>
+            <h3>睡前写三行当日余味</h3>
+            <p>记录今天的一个气味、一句对话、一点心情。丰韵犹饶坚持这个习惯多年，因为余味需要被写下，才会真正留下。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VOICES -->
+  <section class="voices" id="voices">
+    <div class="wrap">
+      <span class="eyebrow">韵友之声</span>
+      <h2>他们这样理解丰韵犹饶</h2>
+      <div class="voice-grid">
+        <div class="voice">
+          <p>“我四十岁之后才开始真正喜欢自己。丰韵犹饶让我知道，那不是自恋，是终于学会了和自己相处。”</p>
+          <div class="who"><span class="avatar" aria-hidden="true">棠</span><div><strong>阿棠</strong><br><span>韵友 · 杭州 · 陶艺工作室主理人</span></div></div>
+        </div>
+        <div class="voice">
+          <p>“丰韵犹饶的餐桌专栏改变了我家待客的方式。少做两道菜，反而聊得更久。”</p>
+          <div class="who"><span class="avatar" aria-hidden="true">岚</span><div><strong>岚姐</strong><br><span>韵友 · 成都 · 餐饮从业者</span></div></div>
+        </div>
+        <div class="voice">
+          <p>“我把丰韵犹饶的十二周清单贴在冰箱上。三个月后，最明显的变化是走路变慢了，但事情没耽误。”</p>
+          <div class="who"><span class="avatar" aria-hidden="true">禾</span><div><strong>禾木</strong><br><span>韵友 · 厦门 · 编辑</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="band" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2>关于丰韵犹饶，你可能想问</h2>
+        <p class="lead">下面是韵友最常提出的五个问题，点击标题即可展开查看回答。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">丰韵犹饶适合什么年龄段的人？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>丰韵犹饶并不设年龄门槛。我们的读者以三十岁以上的人群为主，但内容真正关心的是一种心态：愿意花时间理解自己，也愿意为从容付出耐心。只要你有这份意愿，丰韵犹饶就与你相关。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">丰韵犹饶的线下活动如何参加？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>丰韵犹饶每月在一座城市举办一次小规模对谈，通常在合作的空间里进行，人数控制在二十人以内。你可以通过页面底部的“加入韵友”留下邮箱，我们会提前两周发送当月的活动信息。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">丰韵犹饶会推荐具体的服饰品牌吗？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不会。丰韵犹饶更愿意谈面料、剪裁与色彩逻辑，而不是指定某一品牌。我们相信理解了判断标准，你自己就能做出更合适的选择。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何向丰韵犹饶投稿自己的故事？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>丰韵犹饶长期征集与衣着、餐桌、旅居、心境相关的真实记录。你可以点击页面右下角的“投稿”按钮查看投稿说明，也可以在我们的社区里直接发布，编辑会定期浏览并联系合适的作者。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">丰韵犹饶是否提供付费课程？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>目前丰韵犹饶的公开内容全部免费。线下对谈以自愿参与为原则，部分场地会收取覆盖茶点成本的费用，所有收费信息都会在活动页明确标注。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section class="band alt" id="join">
+    <div class="wrap">
+      <div class="cta">
+        <span class="eyebrow">加入韵友</span>
+        <h2>把你的丰韵犹饶，写进下一期故事</h2>
+        <p>每个月的第一个周末，丰韵犹饶会挑选三封来信刊出。分享你与一件旧衣、一顿饭、一座小城的故事，我们会带着耐心阅读，也会认真回应。</p>
+        <div class="cta-actions">
+          <button class="btn btn-solid" id="copyLinkBtn">复制本页链接</button>
+          <button class="btn btn-line" id="submitBtn">我要投稿</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-about">
+        <h4>丰韵犹饶</h4>
+        <p>丰韵犹饶是一个关于东方丰盈美学与从容生活方式的长期书写计划，记录衣着、餐桌、旅居与心境的日常质感。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#about">品牌理念</a></li>
+          <li><a href="#stories">丰韵故事</a></li>
+          <li><a href="#rituals">日常仪养</a></li>
+          <li><a href="#voices">韵友之声</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务支持</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">投稿说明</a></li>
+          <li><a href="#join">加入韵友</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>邮箱：hello@fengyunyurao.example.com</li>
+          <li>合作：partner@fengyunyurao.example.com</li>
+          <li>工作时间：周一至周五 10:00–18:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 丰韵犹饶 · 保留所有权利</span>
+      <span>丰韵犹饶 · 丰盈而有韵，余裕而从容</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">投稿说明</h3>
+    <p id="modalText">请将你的故事以纯文字形式发送至 hello@fengyunyurao.example.com，邮件主题注明“丰韵犹饶投稿 + 主题方向”。字数建议 800 至 2000 字，可附一张与内容相关的原创照片。我们会在七个工作日内回复是否采用。</p>
+    <div class="modal-actions">
+      <button class="btn btn-line" id="modalClose">关闭</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "丰韵犹饶",
+  "alternateName": "丰韵犹饶生活方式品牌",
+  "url": "https://www.fengyunyurao.example.com/",
+  "description": "丰韵犹饶专注东方丰盈美学与从容生活方式，记录衣着、餐桌、旅居与心境的日常质感。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "丰韵犹饶",
+    "url": "https://www.fengyunyurao.example.com/",
+    "email": "hello@fengyunyurao.example.com"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var mobilePanel = document.getElementById('mobilePanel');
+  menuToggle.addEventListener('click', function(){
+    var open = mobilePanel.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+    menuToggle.textContent = open ? '✕' : '☰';
+  });
+  mobilePanel.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mobilePanel.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent = '☰';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var n = liked ? base + 1 : base;
+      btn.querySelector('.n').textContent = n;
+      btn.querySelector('span[aria-hidden]').textContent = liked ? '♥' : '♡';
+      showToast(liked ? '已为这篇丰韵故事点赞' : '已取消点赞');
+    });
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var stories = Array.prototype.slice.call(document.querySelectorAll('.story'));
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    stories.forEach(function(card){
+      var tagOk = activeTag === 'all' || card.getAttribute('data-tag') === activeTag;
+      var text = (card.getAttribute('data-title') + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  function doSearch(){
+    applyFilter();
+    if((searchInput.value || '').trim()){
+      var count = stories.filter(function(c){ return c.style.display !== 'none'; }).length;
+      showToast(count > 0 ? '找到 ' + count + ' 篇相关丰韵故事' : '暂无匹配，换个词试试');
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value === '') applyFilter();
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(other){
+        if(other !== item){
+          other.classList.remove('open');
+          other.querySelector('.faq-a').style.maxHeight = null;
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        }
+      });
+      if(isOpen){
+        item.classList.remove('open');
+        a.style.maxHeight = null;
+        q.setAttribute('aria-expanded','false');
+      }else{
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制，欢迎分享丰韵犹饶'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done, function(){ fallbackCopy(url, done); });
+    }else{
+      fallbackCopy(url, done);
+    }
+  });
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); cb(); }catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 投稿弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var modalClose = document.getElementById('modalClose');
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    modalMask.classList.add('open');
+  });
+  modalClose.addEventListener('click', function(){
+    modalMask.classList.remove('open');
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) modalMask.classList.remove('open');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modalMask.classList.remove('open');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
